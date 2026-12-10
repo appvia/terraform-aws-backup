@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   module-validation:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@66c4606458262579458cbfb7e85bf3db4e06c622 # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@12ee437a776b7193fd88a039a9f393423bd7d909 # main
     name: Module Validation
     with:
       working-directory: .
